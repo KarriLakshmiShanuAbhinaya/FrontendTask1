@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Codegnan Registration</h1>
+    <form action="./login.html">
+    <label><b>FirstName: </b></label>
+    <input type="text" required>
+    <br>
+    <label><b>LastName:</b> </label>
+    <input type="text" required>
+    <br>
+    <label><b>Email: </b></label>
+    <input type="email" required>
+    <br>
+    <label><b>Mobile:</b></label>
+    <input type="number" reuired minlength="10" maxlength="10">
+    <br>
+    <label><b>Date Of Birth</b></label>
+    <input type="date" required>
+    <br>
+    <label><b>Gender:</b></label>
+    <input type="radio" id="m" name="gender"><label for="m">Male</label>
+    <input type="radio" id="f" name="gender"><label for="f">Female</label>
+    <br>
+    <label><b>Address:</b></label>
+    <textarea></textarea>
+    <br>
+    <label><b>select course</b></label>
+    <select>
+        <option value="">select</option>
+        <option value="java">Java</option>
+        <option value="Python">Python</option>
+        <option value=".net">.Net</option>
+    </select>
+    <br>
+    <label><b>Password:</b></label>
+    <input type="password" required minlength="6" maxlength="10">
+    <br>
+    <input type="submit" value="register">
+    </form>
+</body>
+</html>
